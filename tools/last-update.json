@@ -6,7 +6,153 @@
   "addedTeams": [],
   "addedPlayers": [],
   "removedPlayers": [],
-  "changedCrosshairs": [],
+  "changedCrosshairs": [
+    {
+      "name": "iM",
+      "from": "CSEQvcDJf3yq59EoObCmL9MYjR5xBUUmqFQdw4dpFMFifH",
+      "to": "CSa4s3u7nWE3LYU7bmUKUAAXMBfqU6ONrtXodHnVV3SMiB"
+    },
+    {
+      "name": "b1t",
+      "from": "CSiuObDzWBiXvWXr8UJU5TLsmhBNMJMBaH5AjAS63CFNqF",
+      "to": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF"
+    },
+    {
+      "name": "makazze",
+      "from": "CSLvncEXwSxjR7DGJWthLJUfVKyy3z2kV8xk3Xn5eWmv9A",
+      "to": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF"
+    },
+    {
+      "name": "huNter",
+      "from": "CSuQc9nWf6ZXCGMAHE9PmMYqkMxuPGiAXDM2cdhrCS38NN",
+      "to": "CSfSdW8qiUHhLWdts79VFOv4qQZNyVdHpWYJXq7FRyWC4W"
+    },
+    {
+      "name": "matys",
+      "from": "CSiDnZBAGGG7h4sbNXouhFjP8RZmKL63RyYpVutHodzbjb",
+      "to": "CSo8Onw3RYspXpkEqLXaDmcCARK5oLC866kTsEACinabYj"
+    },
+    {
+      "name": "phzy",
+      "from": "CSVyAdnCQXQEW3V27kyKDXEJwWWOr7whHMJS6zWCvFRm8k",
+      "to": "CS6isPowqunvB9hjeRWL4fsWVkBOe6xHQGqoM9fQ7wkWmU"
+    },
+    {
+      "name": "siuhy",
+      "from": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc",
+      "to": "CStBUFNsubQLc8xKee9kHePBfiCGn5OsMMip4S322dNzvP"
+    },
+    {
+      "name": "Staehr",
+      "from": "CS4Dnfx6zdcreCprHhaAGosUrywGAuPfPF7v9wbsBwdPAe",
+      "to": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF"
+    },
+    {
+      "name": "ryu",
+      "from": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH",
+      "to": "CSouSkYdNZe4u67ss9E4PovcsMn5tSQDk5RDreYxx3TodP"
+    },
+    {
+      "name": "nin9",
+      "from": "CSK6OkBVkhmciDB8JsB8ZStm5vjrbtN6qpDNnAS63CFNqF",
+      "to": "CSCvmGJvrbsAByEhWapqY8C9jLqvstE2WBkYwxKcDhXwGF"
+    },
+    {
+      "name": "bLitz",
+      "from": "CSKeQuQDkmnwWSyQxWKAc9OzrZEYd2azYsO3zBndWvtRvR",
+      "to": "CSjKRdPvoup6z4zAFjhkECEHqYB2bRrJS4uJOHnNkvGp8E"
+    },
+    {
+      "name": "Techno4K",
+      "from": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+      "to": "CSUdnJtdbNzaKNxibBFYXWpEB5ZMp46NStomWuQraAM82a"
+    },
+    {
+      "name": "cobrazera",
+      "from": "CSHnLuP5ZOZARFuo4OHTt7YjHFEJyDANLmuKOhhOykUYtY",
+      "to": "CSwcfU6qZc38WGMOz6VoqG3j8AJarR36sCaSaT8mH36xVO"
+    },
+    {
+      "name": "HObbit",
+      "from": "CSSTHp86Bio65tsi8mC5AEBRwoBRT8pAx9RzTW2NcwOAYF",
+      "to": "CSzHcyfGcCx2WPTNPiOEf2sPBu2wXfxEUvM3r6d4eWmv9A"
+    },
+    {
+      "name": "xiELO",
+      "from": "CSzqKtTjZSPiiFTfs78PtLwEmezhvJsiz3BymiLcDhXwGF",
+      "to": "CST2p6kSYLuaLtnmQRu97JodVCYH4BXBoxKESO5oQjMWQj"
+    },
+    {
+      "name": "zweih",
+      "from": "CS7HwXQESEGwSyTfwuwpU8WvcOcbseknvEEQntMuZLrsXG",
+      "to": "CSANyEEBvWt58XsCpJyJezHZeEJYvsdBTktLhFHGHkQeDS"
+    },
+    {
+      "name": "xfl0ud",
+      "from": "CSVcs8mjPuixoxQ5mcQ4pBrco3LLheocqV6UMjuScyrZQD",
+      "to": "CSirhdv25zMqYnSY3tHmonnUfrdv7wo4bKAGYm2oE9sODT"
+    },
+    {
+      "name": "Krabeni",
+      "from": "CSp7wAbBtndyHiiDixK9HwVeqkMpmP62LHkVJOGKEDDO3Z",
+      "to": "CSKWQu2fpTmMyRTCwp8jkYMazZzEMBepZz4E6pTwVZHHtZ"
+    },
+    {
+      "name": "malbsMd",
+      "from": "CSr6JrLkP4v2iyDfKXHq5phEdi6899Whcqq4WTTyWncaNP",
+      "to": "CSV4izXsO7xSDaBTykDwWPuqX7BprEEV7PHBx9jL2RMpie"
+    },
+    {
+      "name": "JT",
+      "from": "CSErJeDuKJcLOA6T49Lsk5cM2s3Wb8nCG5YVYzJYPGWRoN",
+      "to": "CSZtVDdpYFR4PrmFK8t9uVG7kxhE4LVdaNiOvFse64E2ze"
+    },
+    {
+      "name": "Jorko",
+      "from": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+      "to": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+    },
+    {
+      "name": "LNZ",
+      "from": "CSL7AaRMF74UHiVGqovATqNiCJjVDAHPf78a5zHPzbrZFL",
+      "to": "CS3Y4UuYpxpFvvTTEeZbZ2GtREU4OvzBk3PYFRRWGDtRZf"
+    },
+    {
+      "name": "nqz",
+      "from": "CSb37keF2RKrNZjk7RZkHFooKbUzHxxOib29oFkcCqBvuT",
+      "to": "CSdGxSqoRFGzp4T5ESrXeqYNfUVFQf7hSJY8rTcXqyCjhj"
+    },
+    {
+      "name": "venomzera",
+      "from": "CSiCKfiwojsMpKxyTvWojp3xz9mUyUBxSWxiwRKpnXo68D",
+      "to": "CSG8q2NUajVN6eR4LTA494HT2OSSMzjU8qCcNXsXDodJQE"
+    },
+    {
+      "name": "tomaszin",
+      "from": "CSsChTKOqHqoQHQE5yEWkzxeDvTEXbNnb9UtamCBOCrWhE",
+      "to": "CSZJB3VUYRtkrTMCxhh5VQjbEuHHmePK7CrVAW7yuKT4PF"
+    },
+    {
+      "name": "adamb",
+      "from": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+      "to": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF"
+    },
+    {
+      "name": "INS",
+      "from": "CSD3ijEpdhrdaCiHqhJMPdQxfBr36FeReLtPRTb9XZxLRf",
+      "to": "CSRr9vkYvxysVvBtim8zbirJr5Rysuj7NT9CUFSHhUt9Gk"
+    },
+    {
+      "name": "Vexite",
+      "from": "CSorOVpvYEZNt59kTszam2vaG5vMmr5e7vKNJymYpSjtxH",
+      "to": "CSX8Qfy2nuXDfC6sZLjRcGnU4ct5OC3CFszdm7zF4QEUJe"
+    },
+    {
+      "name": "nettik",
+      "from": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+      "to": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF"
+    }
+  ],
   "migrated": 0,
   "newFormat": 149,
   "legacyFormat": 0,
@@ -14,6 +160,6 @@
   "failed": [
     "Tatu"
   ],
-  "updatedAt": "2026-11-30T01:31:03.243Z",
-  "durationMs": 220406
+  "updatedAt": "2026-12-01T09:04:21.380Z",
+  "durationMs": 271000
 }
