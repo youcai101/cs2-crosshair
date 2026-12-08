@@ -8,64 +8,9 @@
   "removedPlayers": [],
   "changedCrosshairs": [
     {
-      "name": "xertioN",
-      "from": "CSxjjGPzrFwaN7nTwO6etpkOfMbQQi6OcZ7wzBWW3Z4z7H",
-      "to": "CSyDhevm3i5QSoSziNEe9qPSRWfuSJNHijwO7XwhfhuKUU"
-    },
-    {
-      "name": "xelex",
-      "from": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
-      "to": "CSWdKS87ENmh5wSFHrTwXY8JGLocAazobeohNkFn5uF85P"
-    },
-    {
-      "name": "makazze",
-      "from": "CSxwHyYaZpzK6OFoP6UnkyYAbPEPynmcvwpGK5sMcwOAYF",
-      "to": "CSHFGLHhVJ9un3TeVrZOpYqyOAYvstE2WBkYwxKcDhXwGF"
-    },
-    {
-      "name": "Jimpphat",
-      "from": "CSGWM4ia8zAzNjFq47vHJ4oDTPNtR6MwuVKoZpZBEaMBZh",
-      "to": "CSyPyLOSGxNCKGoH6EyOL4dYAtZsPLBdQtMycWzFfSjdrf"
-    },
-    {
-      "name": "try",
-      "from": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
-      "to": "CSBu37V3QBPmfsWZvdkZQA5BumyRYTZoO3TFLyE2uKT4PF"
-    },
-    {
-      "name": "JamYoung",
-      "from": "CSjopb9MTCdAsHoMcQxVFbmiRXXaDmJ2QOvQ5B46p6OVPH",
-      "to": "CSUfRNHzBeQNSSPWK5twXkzUZrCB7RwsMx6ocXsfxtqpzA"
-    },
-    {
-      "name": "Jee",
-      "from": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
-      "to": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF"
-    },
-    {
-      "name": "Mercury",
-      "from": "CSimZYJzBPDFor5ZNXtZo9KpMcUGFzqOOpNV7Di4co3sRd",
-      "to": "CSr6SAEJv9jFQe9235dUJihYciSLAmyFOpYpk4MJrsiFTY"
-    },
-    {
-      "name": "Zero",
-      "from": "CSRabttav5pE5XaLjAadiKUR2en27bnBbRRPmYJ2U7mLXJ",
-      "to": "CSYMYA8ETisjFaTOc3raPnoK67OJPX3xMwUdaRQBpRhjyE"
-    },
-    {
-      "name": "Krimbo",
-      "from": "CSmz5LWFZwt4VOnVPD4whiiXOcSa6TJekiXdday6FK6DHE",
-      "to": "CSsn2LzoonBqsG9aUXvSFu6Z7Hyo7ZVVcqOhpjiiJrZDzi"
-    },
-    {
-      "name": "adamb",
-      "from": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
-      "to": "CS5JPeTtFECGFizuisK5c7PQ2tCU4UaYR83Tnd5NaEe7qi"
-    },
-    {
-      "name": "L1haNg",
-      "from": "CSJawJduJTFEGjfmiOeLbPZHoBmqVhG9ALrrz9jL2RMpie",
-      "to": "CSeP57LD6chfyEhq5RELka6AemAm84MoR2R4dekzeUt9Gk"
+      "name": "saffee",
+      "from": "CSbAwkGGdNmoa7BONkkOLnixMkZOOq7Gx6RU7Koqp8XzoL",
+      "to": "CSMVXBS923AP7SmU4Gt6kvpiJUsrFhmEYY6QxjujsctU8m"
     }
   ],
   "migrated": 0,
@@ -75,6 +20,6 @@
   "failed": [
     "Tatu"
   ],
-  "updatedAt": "2026-12-07T01:20:41.181Z",
-  "durationMs": 206751
+  "updatedAt": "2026-12-08T06:32:28.588Z",
+  "durationMs": 231104
 }
