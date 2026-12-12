@@ -8,54 +8,24 @@
   "removedPlayers": [],
   "changedCrosshairs": [
     {
-      "name": "w0nderful",
-      "from": "CS3Yw39SJieNHrhUv4TnQBPoKcO9Q2yd66EqA3k9JtNZKa",
-      "to": "CSnT6DSQpJDMBmnvrYd9iphetWCeFmhOGR8swTymaGSTBa"
+      "name": "donk",
+      "from": "CSaTx2C7rk3mOaxNSNh9JCskMX8vAD6rEaEUnC83qusjsb",
+      "to": "CSGNEeqn4GjWExbuYBxJPx5DsYYqONGV7S3jWGvCB6zeGG"
     },
     {
-      "name": "makazze",
-      "from": "CSHFGLHhVJ9un3TeVrZOpYqyOAYvstE2WBkYwxKcDhXwGF",
-      "to": "CSNpYcOXiQnrJvuh2kU6zTiKJuQJcLnyteVBUf2ktUGWTX"
+      "name": "yuurih",
+      "from": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+      "to": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
     },
     {
-      "name": "Nertz",
-      "from": "CSnCWacMELAywHFtWjRCPC6H3UQsA44tkbwDWbeiLZKGhF",
-      "to": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF"
+      "name": "kscerato",
+      "from": "CSpKpvH5JUnPNt2xCxniRnQhkVQTGnrJSpcBbemTVzZYqk",
+      "to": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA"
     },
     {
-      "name": "matys",
-      "from": "CSb7MensrSxAQ6kJu4TU2KpAmnsMFjqb9B3ZpLsFwxTkHC",
-      "to": "CShY7tfZqMiTRrQkmHfhmGHY2YpZeNDbsVUtztGysFkhZe"
-    },
-    {
-      "name": "saffee",
-      "from": "CSMVXBS923AP7SmU4Gt6kvpiJUsrFhmEYY6QxjujsctU8m",
-      "to": "CSozovoZxo2yXD5Qezb5OzyYdsk9kekTVTWCV55NDjhRfJ"
-    },
-    {
-      "name": "Rkzinho",
-      "from": "CSUK8RJLOndfETfQxrdoAD3Ji42QHsceAHtUyCJj7a7NuV",
-      "to": "CSGyzVF889DaOhLN6z5OGbXLNc68Q6NVeYkUPevfvB8mJd"
-    },
-    {
-      "name": "JamYoung",
-      "from": "CSUfRNHzBeQNSSPWK5twXkzUZrCB7RwsMx6ocXsfxtqpzA",
-      "to": "CSCeupuKoE4QV4N2oDBTSzBnLEA9SwVQ2HLi4cRQOAh3HB"
-    },
-    {
-      "name": "Krimbo",
-      "from": "CSsn2LzoonBqsG9aUXvSFu6Z7Hyo7ZVVcqOhpjiiJrZDzi",
-      "to": "CSYoQsrcUUNz8pVMsYTiL39UHL6x9xZwiRGG997JVFQKCX"
-    },
-    {
-      "name": "adamb",
-      "from": "CS5JPeTtFECGFizuisK5c7PQ2tCU4UaYR83Tnd5NaEe7qi",
-      "to": "CSQ7sT3tOeARif5HTSFPp3BfpbMoW2PvkffiOdaJsj6GpK"
-    },
-    {
-      "name": "L1haNg",
-      "from": "CSeP57LD6chfyEhq5RELka6AemAm84MoR2R4dekzeUt9Gk",
-      "to": "CSDo7Nu8MUuKMkT2Jw8oGOoanOFPCQAaHhM94FCVi9JDAA"
+      "name": "ZywOo",
+      "from": "CS8OnDnEM6wxb399PxBaMStOMrBFfwGz3yicDNDndzZowM",
+      "to": "CS2Rt4R9q329wNbsO5xJAcn9kNyNmtMAYwd9f3xsmsM8NN"
     }
   ],
   "migrated": 0,
@@ -65,6 +35,6 @@
   "failed": [
     "Tatu"
   ],
-  "updatedAt": "2026-12-11T09:50:47.498Z",
-  "durationMs": 277618
+  "updatedAt": "2026-12-12T10:13:54.596Z",
+  "durationMs": 199965
 }
