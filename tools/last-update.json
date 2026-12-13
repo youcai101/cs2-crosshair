@@ -1,40 +1,38 @@
 {
   "ok": false,
-  "players": 149,
+  "players": 148,
   "teams": 30,
-  "withHistory": 149,
+  "withHistory": 148,
   "addedTeams": [],
   "addedPlayers": [],
-  "removedPlayers": [],
+  "removedPlayers": [
+    "xelex"
+  ],
   "changedCrosshairs": [
     {
-      "name": "donk",
-      "from": "CSaTx2C7rk3mOaxNSNh9JCskMX8vAD6rEaEUnC83qusjsb",
-      "to": "CSGNEeqn4GjWExbuYBxJPx5DsYYqONGV7S3jWGvCB6zeGG"
-    },
-    {
-      "name": "yuurih",
-      "from": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
-      "to": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
-    },
-    {
       "name": "kscerato",
-      "from": "CSpKpvH5JUnPNt2xCxniRnQhkVQTGnrJSpcBbemTVzZYqk",
-      "to": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA"
+      "from": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA",
+      "to": "CSr7iWfnsDYJpFY4i6MPUXnHnjLf59p2XYffChWhi5Gvre"
     },
     {
-      "name": "ZywOo",
-      "from": "CS8OnDnEM6wxb399PxBaMStOMrBFfwGz3yicDNDndzZowM",
-      "to": "CS2Rt4R9q329wNbsO5xJAcn9kNyNmtMAYwd9f3xsmsM8NN"
+      "name": "makazze",
+      "from": "CSNpYcOXiQnrJvuh2kU6zTiKJuQJcLnyteVBUf2ktUGWTX",
+      "to": "CSVzaypi6B8Vt9vscyfPebCC2qjwXfxEUvM3r6d4eWmv9A"
+    },
+    {
+      "name": "matys",
+      "from": "CShY7tfZqMiTRrQkmHfhmGHY2YpZeNDbsVUtztGysFkhZe",
+      "to": "CSTum3CfNRAuPAYuTjGJZzJE8v7OtRxRo3z8ZrFdYAe4TV"
     }
   ],
   "migrated": 0,
-  "newFormat": 149,
+  "newFormat": 148,
   "legacyFormat": 0,
   "unknownStyles": [],
   "failed": [
+    "xelex(fetch failed)",
     "Tatu"
   ],
-  "updatedAt": "2026-12-12T10:13:54.596Z",
-  "durationMs": 199965
+  "updatedAt": "2026-12-13T08:03:14.449Z",
+  "durationMs": 198407
 }
