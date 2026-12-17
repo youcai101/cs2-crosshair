@@ -8,29 +8,59 @@
   "removedPlayers": [],
   "changedCrosshairs": [
     {
+      "name": "alex666",
+      "from": "CSEkrmSnbVR9AP5GYvdJa2tdr53nsU6h9Ww3BxYtDeOSrB",
+      "to": "CSzZeBCp3Xd48Opnf8kCxKfHbXQwHsXt8TL4GyE2uKT4PF"
+    },
+    {
+      "name": "kensizor",
+      "from": "CSaAKehviG3zFukLsyjYxdHnKe64nutWskBeTkzhxtqpzA",
+      "to": "CSSeh46PKa7LLaYb3H8w8sUdjVsNTBCw6SC6VUuWV3SMiB"
+    },
+    {
+      "name": "esenthial",
+      "from": "CSdpH9aUv4mNAWc2hfAOdTrJ8J6H6HUFuvWxYMZXshvmPG",
+      "to": "CS6X7OvtzymyRxuxewXcLmrGQtcrAt3MVi3yYQXGV5bq8E"
+    },
+    {
+      "name": "s1zzi",
+      "from": "CSmAO3t9TW5DDtYnOKz5NR6fSOu2W33VYDXzUEcRMRxyZd",
+      "to": "CSYQeOKQOjRM5jUsyJFBm8hDNnq5awfe4fQSD6JXP488UR"
+    },
+    {
+      "name": "nilo",
+      "from": "CSWPGeYajpojH3bbuBd4qQzymN44JiquDNSTUZNxVvGZ2c",
+      "to": "CS5rVs2bCMRTQSAGMjbhvZU7GkQUusoB5RnK4ToE7eQNjc"
+    },
+    {
+      "name": "susp",
+      "from": "CSL7p8xW2ib2XyW6oYMCGQBXNfOpGY2JvZB6WSVvXb8pqj",
+      "to": "CSOzBchVKRuPhc4Kvz7vJvXJTw94AaFVVWxJ8VJ6SQv5hC"
+    },
+    {
+      "name": "MartinezSa",
+      "from": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+      "to": "CSTKDLLmAs5RDh9wPdBrZsyMWxZqpimRcaikESKxXdzbiA"
+    },
+    {
+      "name": "Chr1zN",
+      "from": "CSMYfZfy4By5pRVKzEt33i5AGzZrQ6UvmGnDuP4DJHHd9B",
+      "to": "CS7CdGv4eTranhhMGjLdKCdxKJFHBN7WEPJFdZ25x79hkX"
+    },
+    {
+      "name": "Westmelon",
+      "from": "CSeEorPhbPSLxrcrApwReyVK5N2KZKVzw26C32PuXb8pqj",
+      "to": "CSM4nCF8FCU9DEWeQJh5kf8wHccaj5SWK5MGU6JTB4qBrC"
+    },
+    {
+      "name": "Starry",
+      "from": "CSGEemBOSKvQ32L8qfO8fdGBMo5rTmbhqkARASfsCo2QVQ",
+      "to": "CScApcju7Z5YYkxcDazSABCeENGAdva7ymnKaFbapAiUEP"
+    },
+    {
       "name": "jks",
-      "from": "CSnnQS9nGDmSTWcOUhhHYtmHapcCniCDV6sQJ72jcAh3Jc",
-      "to": "CSQ6mnuzeLDaivxaK2a2JmDJnrcUPL7SiyXNtrGHQ8ABhm"
-    },
-    {
-      "name": "aliStair",
-      "from": "CSSMsYrpoCFmPZPpfsUnvKnEK9kQhZsVD6txU9bFtYZVJe",
-      "to": "CSvSKw6MXSF3NTzDmAzx7MBvvObherDfidThwzyZ2PCLKb"
-    },
-    {
-      "name": "INS",
-      "from": "CSRr9vkYvxysVvBtim8zbirJr5Rysuj7NT9CUFSHhUt9Gk",
-      "to": "CSFYpE3NxK9pOhceEta4vsWHfBH8oEYq9eBqmWAJ5yY7tW"
-    },
-    {
-      "name": "Vexite",
-      "from": "CSFvyKbciwWV49t3T4AOZAr2uQzi2L68sfj9krnVszwBAA",
-      "to": "CSG4PtNpj8jYVQfVHjjZQzEq5TMxJLGocfnPPt76AMAJ9i"
-    },
-    {
-      "name": "nettik",
-      "from": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
-      "to": "CSwqJn2T9WrDMXH2H874tXpbtUdO3AUAYBPuNWOELdcFWN"
+      "from": "CSQ6mnuzeLDaivxaK2a2JmDJnrcUPL7SiyXNtrGHQ8ABhm",
+      "to": "CSnnQS9nGDmSTWcOUhhHYtmHapcCniCDV6sQJ72jcAh3Jc"
     }
   ],
   "migrated": 0,
@@ -40,6 +70,6 @@
   "failed": [
     "Tatu"
   ],
-  "updatedAt": "2026-12-16T09:00:34.886Z",
-  "durationMs": 218534
+  "updatedAt": "2026-12-17T01:01:04.179Z",
+  "durationMs": 192978
 }
