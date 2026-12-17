@@ -8,59 +8,19 @@
   "removedPlayers": [],
   "changedCrosshairs": [
     {
-      "name": "alex666",
-      "from": "CSEkrmSnbVR9AP5GYvdJa2tdr53nsU6h9Ww3BxYtDeOSrB",
-      "to": "CSzZeBCp3Xd48Opnf8kCxKfHbXQwHsXt8TL4GyE2uKT4PF"
-    },
-    {
       "name": "kensizor",
-      "from": "CSaAKehviG3zFukLsyjYxdHnKe64nutWskBeTkzhxtqpzA",
-      "to": "CSSeh46PKa7LLaYb3H8w8sUdjVsNTBCw6SC6VUuWV3SMiB"
+      "from": "CSSeh46PKa7LLaYb3H8w8sUdjVsNTBCw6SC6VUuWV3SMiB",
+      "to": "CSBmvBPOVdAuArKb5apV3eszKeMrdQTDv8J3i3ftDeOSrB"
     },
     {
-      "name": "esenthial",
-      "from": "CSdpH9aUv4mNAWc2hfAOdTrJ8J6H6HUFuvWxYMZXshvmPG",
-      "to": "CS6X7OvtzymyRxuxewXcLmrGQtcrAt3MVi3yYQXGV5bq8E"
+      "name": "JamYoung",
+      "from": "CSS9h9qEqFs6Jb9LZFdwWHNfuSXNXwH8U3GGDF9NB2xOym",
+      "to": "CSiwf9D6E76kkq9fpAEqneWQSfNJQn6GqJxG52PuXb8pqj"
     },
     {
-      "name": "s1zzi",
-      "from": "CSmAO3t9TW5DDtYnOKz5NR6fSOu2W33VYDXzUEcRMRxyZd",
-      "to": "CSYQeOKQOjRM5jUsyJFBm8hDNnq5awfe4fQSD6JXP488UR"
-    },
-    {
-      "name": "nilo",
-      "from": "CSWPGeYajpojH3bbuBd4qQzymN44JiquDNSTUZNxVvGZ2c",
-      "to": "CS5rVs2bCMRTQSAGMjbhvZU7GkQUusoB5RnK4ToE7eQNjc"
-    },
-    {
-      "name": "susp",
-      "from": "CSL7p8xW2ib2XyW6oYMCGQBXNfOpGY2JvZB6WSVvXb8pqj",
-      "to": "CSOzBchVKRuPhc4Kvz7vJvXJTw94AaFVVWxJ8VJ6SQv5hC"
-    },
-    {
-      "name": "MartinezSa",
+      "name": "Jee",
       "from": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
-      "to": "CSTKDLLmAs5RDh9wPdBrZsyMWxZqpimRcaikESKxXdzbiA"
-    },
-    {
-      "name": "Chr1zN",
-      "from": "CSMYfZfy4By5pRVKzEt33i5AGzZrQ6UvmGnDuP4DJHHd9B",
-      "to": "CS7CdGv4eTranhhMGjLdKCdxKJFHBN7WEPJFdZ25x79hkX"
-    },
-    {
-      "name": "Westmelon",
-      "from": "CSeEorPhbPSLxrcrApwReyVK5N2KZKVzw26C32PuXb8pqj",
-      "to": "CSM4nCF8FCU9DEWeQJh5kf8wHccaj5SWK5MGU6JTB4qBrC"
-    },
-    {
-      "name": "Starry",
-      "from": "CSGEemBOSKvQ32L8qfO8fdGBMo5rTmbhqkARASfsCo2QVQ",
-      "to": "CScApcju7Z5YYkxcDazSABCeENGAdva7ymnKaFbapAiUEP"
-    },
-    {
-      "name": "jks",
-      "from": "CSQ6mnuzeLDaivxaK2a2JmDJnrcUPL7SiyXNtrGHQ8ABhm",
-      "to": "CSnnQS9nGDmSTWcOUhhHYtmHapcCniCDV6sQJ72jcAh3Jc"
+      "to": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF"
     }
   ],
   "migrated": 0,
@@ -70,6 +30,6 @@
   "failed": [
     "Tatu"
   ],
-  "updatedAt": "2026-12-17T01:01:04.179Z",
-  "durationMs": 192978
+  "updatedAt": "2026-12-17T22:57:02.451Z",
+  "durationMs": 197283
 }
