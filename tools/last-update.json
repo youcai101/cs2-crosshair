@@ -8,29 +8,44 @@
   "removedPlayers": [],
   "changedCrosshairs": [
     {
+      "name": "dgt",
+      "from": "CScMrY46GdNQmN3ZvGdKEPWa6P4OGDHb4sHqPXhzhDcCyG",
+      "to": "CSd5GXXkZsGXSKUDf9Ae74SoOJqLkJOXHYiYOWdN9cbnaa"
+    },
+    {
+      "name": "luchov",
+      "from": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+      "to": "CS8nfZ6ze9CYTV8zWLSGCyPQY8MShdwjhVcbjQXGV5bq8E"
+    },
+    {
+      "name": "alex666",
+      "from": "CSzZeBCp3Xd48Opnf8kCxKfHbXQwHsXt8TL4GyE2uKT4PF",
+      "to": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF"
+    },
+    {
       "name": "s1zzi",
-      "from": "CSYQeOKQOjRM5jUsyJFBm8hDNnq5awfe4fQSD6JXP488UR",
-      "to": "CSiTaVJDEKRPryyJcusRG9cz7t85awfe4fQSD6JXP488UR"
+      "from": "CSiTaVJDEKRPryyJcusRG9cz7t85awfe4fQSD6JXP488UR",
+      "to": "CSxmyNBoGO3VMH2himVtaeNKqak9xD8OLwxNojMtqAiUEP"
     },
     {
-      "name": "JamYoung",
-      "from": "CSiwf9D6E76kkq9fpAEqneWQSfNJQn6GqJxG52PuXb8pqj",
-      "to": "CSmim8SZjSb53c6kXdwDqUAdautuVv4sMRRdonG8O2LmBZ"
-    },
-    {
-      "name": "Zero",
-      "from": "CSYMYA8ETisjFaTOc3raPnoK67OJPX3xMwUdaRQBpRhjyE",
-      "to": "CSNDvfVaKamk85aiFUpBTVcF4mnQZ7XHyBpVpvQZFOPD7L"
+      "name": "adamb",
+      "from": "CSQ7sT3tOeARif5HTSFPp3BfpbMoW2PvkffiOdaJsj6GpK",
+      "to": "CSeNKRx5qHrQmjs9KTye3BiQXjcTD6ubzWSQWCpnsemHzC"
     },
     {
       "name": "susp",
-      "from": "CSOzBchVKRuPhc4Kvz7vJvXJTw94AaFVVWxJ8VJ6SQv5hC",
-      "to": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+      "from": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+      "to": "CSWP2PBwOoFExCviG8ddQum4RSQG6zjZyUOQ7idmH36xVO"
     },
     {
-      "name": "jks",
-      "from": "CSnnQS9nGDmSTWcOUhhHYtmHapcCniCDV6sQJ72jcAh3Jc",
-      "to": "CSAeVXOFFeXcCopXvAQG6TWErqbSbNHQ2SAos7XoPENwOK"
+      "name": "Westmelon",
+      "from": "CSM4nCF8FCU9DEWeQJh5kf8wHccaj5SWK5MGU6JTB4qBrC",
+      "to": "CSu8spsDRfCOLBfeZsSGNtnCYRFPpm3ONrMdx46yJpQiZe"
+    },
+    {
+      "name": "EmiliaQAQ",
+      "from": "CSye8L7bMUaxxPNJ98fX9dsKRNtK9MdDmGYGi5LJFiZ7FJ",
+      "to": "CSEmyAoept4y5UHrCcWCqzYSrS6nKbvTaveDvb8dwLVDPJ"
     }
   ],
   "migrated": 0,
@@ -40,6 +55,6 @@
   "failed": [
     "Tatu"
   ],
-  "updatedAt": "2026-12-18T22:56:44.536Z",
-  "durationMs": 212208
+  "updatedAt": "2026-12-19T22:21:33.856Z",
+  "durationMs": 195072
 }
