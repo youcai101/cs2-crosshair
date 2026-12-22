@@ -6,18 +6,7 @@
   "addedTeams": [],
   "addedPlayers": [],
   "removedPlayers": [],
-  "changedCrosshairs": [
-    {
-      "name": "dgt",
-      "from": "CSBOVitPphsky3UiykubGYeja7k4bxHY2db2GuiaXxmyhi",
-      "to": "CSzkTBJYf4H2OcLatV6xLpMmEaiMO79OiTicGXmRhaRqFK"
-    },
-    {
-      "name": "luchov",
-      "from": "CSpZK3KAEsbejxcULfmshMLMezjrbtN6qpDNnAS63CFNqF",
-      "to": "CSDounmcVbi4TbMrjYTHCetjBDe5hDGTdaRBdvTMfePunP"
-    }
-  ],
+  "changedCrosshairs": [],
   "migrated": 0,
   "newFormat": 149,
   "legacyFormat": 0,
@@ -25,6 +14,6 @@
   "failed": [
     "Tatu"
   ],
-  "updatedAt": "2026-12-22T01:38:54.050Z",
-  "durationMs": 165922
+  "updatedAt": "2026-12-22T23:55:58.892Z",
+  "durationMs": 176294
 }
