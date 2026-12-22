@@ -9,28 +9,13 @@
   "changedCrosshairs": [
     {
       "name": "dgt",
-      "from": "CSd5GXXkZsGXSKUDf9Ae74SoOJqLkJOXHYiYOWdN9cbnaa",
-      "to": "CSBOVitPphsky3UiykubGYeja7k4bxHY2db2GuiaXxmyhi"
+      "from": "CSBOVitPphsky3UiykubGYeja7k4bxHY2db2GuiaXxmyhi",
+      "to": "CSzkTBJYf4H2OcLatV6xLpMmEaiMO79OiTicGXmRhaRqFK"
     },
     {
       "name": "luchov",
-      "from": "CS8nfZ6ze9CYTV8zWLSGCyPQY8MShdwjhVcbjQXGV5bq8E",
-      "to": "CSpZK3KAEsbejxcULfmshMLMezjrbtN6qpDNnAS63CFNqF"
-    },
-    {
-      "name": "JamYoung",
-      "from": "CSmim8SZjSb53c6kXdwDqUAdautuVv4sMRRdonG8O2LmBZ",
-      "to": "CSjopb9MTCdAsHoMcQxVFbmiRXXaDmJ2QOvQ5B46p6OVPH"
-    },
-    {
-      "name": "Zero",
-      "from": "CSNDvfVaKamk85aiFUpBTVcF4mnQZ7XHyBpVpvQZFOPD7L",
-      "to": "CSUYWGcxWCR4fyBPArTdHr5YvHUxNvFmZGKoPdAzsajzhi"
-    },
-    {
-      "name": "INS",
-      "from": "CSFYpE3NxK9pOhceEta4vsWHfBH8oEYq9eBqmWAJ5yY7tW",
-      "to": "CSDUsRxVT4qGHKtaRTDWJBWNkfVaQ4YbUzXyXtG9XsyjBZ"
+      "from": "CSpZK3KAEsbejxcULfmshMLMezjrbtN6qpDNnAS63CFNqF",
+      "to": "CSDounmcVbi4TbMrjYTHCetjBDe5hDGTdaRBdvTMfePunP"
     }
   ],
   "migrated": 0,
@@ -40,6 +25,6 @@
   "failed": [
     "Tatu"
   ],
-  "updatedAt": "2026-12-20T22:36:26.994Z",
-  "durationMs": 198392
+  "updatedAt": "2026-12-22T01:38:54.050Z",
+  "durationMs": 165922
 }
