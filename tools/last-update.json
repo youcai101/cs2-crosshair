@@ -6,7 +6,18 @@
   "addedTeams": [],
   "addedPlayers": [],
   "removedPlayers": [],
-  "changedCrosshairs": [],
+  "changedCrosshairs": [
+    {
+      "name": "Westmelon",
+      "from": "CSu8spsDRfCOLBfeZsSGNtnCYRFPpm3ONrMdx46yJpQiZe",
+      "to": "CS4vKOJOpFh8fSvXYjGqfwUDwdZtxj2tZRcEqOyC9MHcYj"
+    },
+    {
+      "name": "3gl",
+      "from": "CSY3hbAs6JQ3BFxETUQqUrVZG5LrTQxNYF2UevqB9MHcYj",
+      "to": "CS7BzRBQdWx2tfaGb8fwAPyONcMmNPGFuGVNRW8KFQYhVP"
+    }
+  ],
   "migrated": 0,
   "newFormat": 149,
   "legacyFormat": 0,
@@ -14,6 +25,6 @@
   "failed": [
     "Tatu"
   ],
-  "updatedAt": "2026-12-24T23:38:03.127Z",
-  "durationMs": 154685
+  "updatedAt": "2026-12-25T23:30:19.729Z",
+  "durationMs": 139504
 }
