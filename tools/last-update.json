@@ -9,13 +9,13 @@
   "changedCrosshairs": [
     {
       "name": "Westmelon",
-      "from": "CSu8spsDRfCOLBfeZsSGNtnCYRFPpm3ONrMdx46yJpQiZe",
-      "to": "CS4vKOJOpFh8fSvXYjGqfwUDwdZtxj2tZRcEqOyC9MHcYj"
+      "from": "CS4vKOJOpFh8fSvXYjGqfwUDwdZtxj2tZRcEqOyC9MHcYj",
+      "to": "CSu8spsDRfCOLBfeZsSGNtnCYRFPpm3ONrMdx46yJpQiZe"
     },
     {
-      "name": "3gl",
-      "from": "CSY3hbAs6JQ3BFxETUQqUrVZG5LrTQxNYF2UevqB9MHcYj",
-      "to": "CS7BzRBQdWx2tfaGb8fwAPyONcMmNPGFuGVNRW8KFQYhVP"
+      "name": "C4LLM3SU3",
+      "from": "CSPE8KfDXhc2Vq3jkHzBidffJnvr4kDTekmWJaHSJ3iqQC",
+      "to": "CSf6UbBLOaBWGKn3EnqMSyMuEF5DiHzaw5RKZOivsuEeAd"
     }
   ],
   "migrated": 0,
@@ -25,6 +25,6 @@
   "failed": [
     "Tatu"
   ],
-  "updatedAt": "2026-12-25T23:30:19.729Z",
-  "durationMs": 139504
+  "updatedAt": "2026-12-29T02:33:11.828Z",
+  "durationMs": 156729
 }
