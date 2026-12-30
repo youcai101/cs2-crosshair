@@ -8,14 +8,14 @@
   "removedPlayers": [],
   "changedCrosshairs": [
     {
-      "name": "Westmelon",
-      "from": "CS4vKOJOpFh8fSvXYjGqfwUDwdZtxj2tZRcEqOyC9MHcYj",
-      "to": "CSu8spsDRfCOLBfeZsSGNtnCYRFPpm3ONrMdx46yJpQiZe"
+      "name": "z4kr",
+      "from": "CSRPOr45f3jxb2vdhFTuvSHJCP7LeeFdOu8RsTcXqyCjhj",
+      "to": "CS4vKOJOpFh8fSvXYjGqfwUDwdZtxj2tZRcEqOyC9MHcYj"
     },
     {
       "name": "C4LLM3SU3",
-      "from": "CSPE8KfDXhc2Vq3jkHzBidffJnvr4kDTekmWJaHSJ3iqQC",
-      "to": "CSf6UbBLOaBWGKn3EnqMSyMuEF5DiHzaw5RKZOivsuEeAd"
+      "from": "CSf6UbBLOaBWGKn3EnqMSyMuEF5DiHzaw5RKZOivsuEeAd",
+      "to": "CSWES2DOHtZHdFpsoqPMPVB2O63xXdS33mdntCTHbC9TMT"
     }
   ],
   "migrated": 0,
@@ -25,6 +25,6 @@
   "failed": [
     "Tatu"
   ],
-  "updatedAt": "2026-12-29T02:33:11.828Z",
-  "durationMs": 156729
+  "updatedAt": "2026-12-30T00:51:30.365Z",
+  "durationMs": 140953
 }
