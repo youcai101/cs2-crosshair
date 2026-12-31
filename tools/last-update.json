@@ -9,13 +9,8 @@
   "changedCrosshairs": [
     {
       "name": "z4kr",
-      "from": "CSRPOr45f3jxb2vdhFTuvSHJCP7LeeFdOu8RsTcXqyCjhj",
-      "to": "CS4vKOJOpFh8fSvXYjGqfwUDwdZtxj2tZRcEqOyC9MHcYj"
-    },
-    {
-      "name": "C4LLM3SU3",
-      "from": "CSf6UbBLOaBWGKn3EnqMSyMuEF5DiHzaw5RKZOivsuEeAd",
-      "to": "CSWES2DOHtZHdFpsoqPMPVB2O63xXdS33mdntCTHbC9TMT"
+      "from": "CS4vKOJOpFh8fSvXYjGqfwUDwdZtxj2tZRcEqOyC9MHcYj",
+      "to": "CSRPOr45f3jxb2vdhFTuvSHJCP7LeeFdOu8RsTcXqyCjhj"
     }
   ],
   "migrated": 0,
@@ -25,6 +20,6 @@
   "failed": [
     "Tatu"
   ],
-  "updatedAt": "2026-12-30T00:51:30.365Z",
-  "durationMs": 140953
+  "updatedAt": "2026-12-31T00:34:37.531Z",
+  "durationMs": 244185
 }
