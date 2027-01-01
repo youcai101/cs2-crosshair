@@ -6,13 +6,7 @@
   "addedTeams": [],
   "addedPlayers": [],
   "removedPlayers": [],
-  "changedCrosshairs": [
-    {
-      "name": "z4kr",
-      "from": "CS4vKOJOpFh8fSvXYjGqfwUDwdZtxj2tZRcEqOyC9MHcYj",
-      "to": "CSRPOr45f3jxb2vdhFTuvSHJCP7LeeFdOu8RsTcXqyCjhj"
-    }
-  ],
+  "changedCrosshairs": [],
   "migrated": 0,
   "newFormat": 149,
   "legacyFormat": 0,
@@ -20,6 +14,6 @@
   "failed": [
     "Tatu"
   ],
-  "updatedAt": "2026-12-31T00:34:37.531Z",
-  "durationMs": 244185
+  "updatedAt": "2027-01-01T00:50:51.392Z",
+  "durationMs": 149161
 }
